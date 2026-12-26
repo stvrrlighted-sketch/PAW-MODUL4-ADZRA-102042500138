@@ -37,7 +37,7 @@
             
             {{-- TODO 7b: Tambahkan tombol Export CSV yang mengarah ke route('assignments.export-csv', $assignment) --}}
 
-            <a href="{{ route('assignments.export-csv', $assigment) }}" class="btn btn-secondary btn-sm">
+            <a href="{{ route('assignments.export-csv', $assignment) }}" class="btn btn-secondary btn-sm">
                 Export CSV
             </a>
         </div>
